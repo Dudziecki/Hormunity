@@ -1,0 +1,25 @@
+﻿@import "./base/reset.css";
+@import "./base/variables.css";
+@import "./base/utilities.css";
+@import "./components/navbar.css";
+@import "./components/hero.css";
+@import "./components/products.css";
+@import "./components/footer.css";
+@import "./components/cart-modal.css";
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+::selection {
+  background-color: var(--color-brand);
+}
