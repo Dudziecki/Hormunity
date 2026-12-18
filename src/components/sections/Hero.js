@@ -6,11 +6,13 @@
   tubeIcon,
 } from "../shared/icons.js";
 
+import flowersImg from "../../assets/images/flowers.png";
+
 export function createHero() {
   return `
     <section class="hero" aria-label="Main hero">
       <div class="hero__bg">
-        <img src="/src/assets/images/flowers.png" alt="" class="hero__bg-image" aria-hidden="true" loading="eager">
+        <img src="${flowersImg}" alt="" class="hero__bg-image" aria-hidden="true" loading="eager">
         <div class="hero__bg-overlay"></div>
       </div>
 

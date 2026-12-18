@@ -1,4 +1,10 @@
-﻿export const products = [
+﻿import product1Img from "../assets/images/product-1.png";
+import product2Img from "../assets/images/product-2.png";
+import product3Img from "../assets/images/product-3.png";
+import product4Img from "../assets/images/product-4.png";
+import product5Img from "../assets/images/product-5.png";
+
+export const products = [
   {
     id: 1,
     name: "Saccharomyces boulardi",
@@ -7,7 +13,7 @@
     oldPrice: null,
     discount: null,
     badge: null,
-    image: "/src/assets/images/product-1.png",
+    image: product1Img,
     isFavorite: false,
   },
   {
@@ -21,7 +27,7 @@
       text: "Popular",
       color: "#e5a749",
     },
-    image: "/src/assets/images/product-2.png",
+    image: product2Img,
     isFavorite: false,
   },
   {
@@ -35,7 +41,7 @@
       text: "50% off",
       color: "#658754",
     },
-    image: "/src/assets/images/product-3.png",
+    image: product3Img,
     isFavorite: false,
     isFeatured: true,
   },
@@ -47,7 +53,7 @@
     oldPrice: null,
     discount: null,
     badge: null,
-    image: "/src/assets/images/product-4.png",
+    image: product4Img,
     isFavorite: true,
   },
   {
@@ -61,7 +67,7 @@
       text: "25% off",
       color: "#658754",
     },
-    image: "/src/assets/images/product-5.png",
+    image: product5Img,
     isFavorite: true,
   },
 ];
